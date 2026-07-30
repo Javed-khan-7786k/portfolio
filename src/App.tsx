@@ -5,7 +5,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Resume from './components/Resume';
 import Portfolio from './components/Portfolio';
-import Contact from './components/Contact';
+import Contact from './components/Contact'; 
 
 function CustomCursor() {
   const cursorX = useMotionValue(-100);
