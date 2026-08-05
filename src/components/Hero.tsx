@@ -113,7 +113,7 @@ export default function Hero() {
                 <img 
                   src="/profile.jpg" 
                   alt={USER.name} 
-                  className="w-full h-full object-cover border border-thin rounded-sm grayscale group-hover:grayscale-0 transition-all duration-500 relative z-10"
+                  className="w-full h-full object-cover border border-thin rounded-sm  group-hover:grayscale-3 transition-all duration-500 relative z-10"
                   onError={(e) => {
                     e.currentTarget.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop";
                   }}
